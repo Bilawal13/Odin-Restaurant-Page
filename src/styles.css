@@ -1,0 +1,160 @@
+#navBar {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 40px;
+    background-color: lightgray;
+}
+
+.navLinks{
+    display: flex;
+    gap: 20px;
+}
+
+#logo{
+    font-size: 24px;
+    font-weight: bold;
+     display: flex;
+    gap: 10px;
+}
+.navLinks button{
+    padding: 10px;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.navLinks button:hover{
+    color: blue;
+    background-color: lightblue;
+}
+
+#homePage{
+    background-image: url('./Gemini_Generated_Image_s1gpg8s1gpg8s1gp.png');
+    height: 400px;
+    width: 100%;
+
+}
+
+body{
+    background-image: url('./Gemini_Generated_Image_drz5q9drz5q9drz5.png');
+
+}
+
+h1 ,h2,ul,p{
+    color: white;
+}
+
+#mainContent{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    align-items: center;
+   width: 100%;
+   box-sizing: border-box;
+   
+}
+
+#menuPage {
+    width: 100%;           /* Ensure the menu section itself is full width */
+    max-width: 1000px;     /* Optional: Keeps it from getting TOO wide on giant screens */
+    display: flex;
+    flex-direction: column;
+}
+   #menuHeader {
+    display: flex;
+    justify-content: space-between; /* This pushes them to opposite ends */
+    align-items: center;            /* Keeps them vertically aligned */
+    width: 100%;                    /* Crucial to span the page */
+    max-width: 1000px;              /* Match this to your menuItems width */
+    margin: 0 auto;                 /* Centers the header container itself */
+    padding: 10px 0;                /* Optional: adds some breathing room */
+}
+
+#menuHeader button{
+
+   background-color: white;
+    border: 1px solid maroon;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+    cursor: pointer;
+    font-size: 14px;
+    color: maroon    ;
+    padding: 4px 12px;
+    margin: 0;
+}
+
+#menuItems {
+  background-color: rgb(105, 15, 15);
+    width: 100%;           /* Force this to span the whole width of #menuPage */
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+    min-height: 100px;     /* Helps visibility when empty */
+}   
+
+
+
+dialog {
+    border: none;
+    border-radius: 12px;
+    padding: 20px;
+   
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    width: 90%;
+    max-width: 400px;
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.5); /* Blurs the background */
+    backdrop-filter: blur(3px);
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: flex-start;
+ 
+
+}
+
+#itemForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* This creates the gap between the two input groups */
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px; /* Small gap between the label and the input box */
+}
+
+#itemForm input {
+    width: 100%; /* Makes both inputs equal length */
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Crucial: includes padding in the 100% width */
+}
+
+/* Style the buttons to match your maroon theme */
+#submitItem {
+    background-color: maroon;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#closeModal {
+    background: none;
+    border: 1px solid #ccc;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
