@@ -1,9 +1,16 @@
 // webpack.config.js
 import path from "node:path";
 import HtmlWebpackPlugin from "html-webpack-plugin";
+import { merge } from 'webpack-merge';
+import common from './webpack.common.js';
+
+export default merge(common, {
+  mode: 'production',
+});
+
 
 export default {
-  mode: "development",
+  mode: "production",
   entry: "./src/restaurant_page.js",
   output: {
     filename: "main.js",
